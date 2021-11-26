@@ -15,3 +15,5 @@ SSH into your pi-star and run:
 curl https://raw.githubusercontent.com/nolith/Pi-Star_Binaries_sbin/M17/pistar-install-m17 | sudo bash -
 ```
 
+You can review the installation script [here](https://github.com/nolith/Pi-Star_Binaries_sbin/blob/M17/pistar-install-m17).
+
