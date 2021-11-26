@@ -17,3 +17,12 @@ curl https://raw.githubusercontent.com/nolith/Pi-Star_Binaries_sbin/M17/pistar-i
 
 You can review the installation script [here](https://github.com/nolith/Pi-Star_Binaries_sbin/blob/M17/pistar-install-m17).
 
+
+### Uninstall
+
+You can remove the changes made by this script running
+
+```bash
+sudo pistar-uninstall-m17
+```
+
