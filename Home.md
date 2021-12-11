@@ -2,7 +2,7 @@
 
 **Beware this is highly experimental and may break your pi-star**
 
-Review the changes compare d to a regular pi-star:
+Review the changes compared to a regular pi-star:
 
 - [/usr/local/sbin changes](https://github.com/AndyTaylorTweet/Pi-Star_Binaries_sbin/compare/master...nolith:M17)
 - [/usr/local/bin changes](https://github.com/AndyTaylorTweet/Pi-Star_v4_Binaries_bin/compare/master...nolith:M17)
