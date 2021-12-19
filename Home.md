@@ -17,6 +17,16 @@ curl https://raw.githubusercontent.com/nolith/Pi-Star_Binaries_sbin/M17/pistar-i
 
 You can review the installation script [here](https://github.com/nolith/Pi-Star_Binaries_sbin/blob/M17/pistar-install-m17).
 
+At the end of the installation you will need to upgrade your modem fw with something that supports M17 (min 1.6.0 for hotspot hats).
+
+You can enable the M17 mode from the pistar web interface and change the default reflector.
+
+
+A complete config editor is available under the advanced settings.
+
+
+
+
 
 ### Uninstall
 
